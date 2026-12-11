@@ -150,21 +150,21 @@
   resolved "https://registry.yarnpkg.com/@jupiterone/platform-sdk-errors/-/platform-sdk-errors-4.2.8.tgz#47559fa1e189d17fb4842c614d085c3a7417c039"
   integrity sha512-f30T/FXrHpkKMfRDWXOzRD8lhJUNyZ21x10mxiAUJ8G+TgkO+VScYqhRKAgjhhF8uTCrwpqQ4etkwnCTj0uEgw==
 
-"@jupiterone/query-language-interface-types@^6.8.3":
-  version "6.8.3"
-  resolved "https://registry.yarnpkg.com/@jupiterone/query-language-interface-types/-/query-language-interface-types-6.8.3.tgz#a8da428552c9dd14298d28dccbce324869a043d6"
-  integrity sha512-u1Sny3+BijmoxaUI75d4/fSQXWh1tDsW7dzqQCy1cBObdJRTOvl45tkx8i9LZMkxF5/B/a2mkZs77em6DQeOdw==
+"@jupiterone/query-language-interface-types@^6.9.0":
+  version "6.9.0"
+  resolved "https://registry.yarnpkg.com/@jupiterone/query-language-interface-types/-/query-language-interface-types-6.9.0.tgz#b7bc19f17a807390a8fac41bc52d0bf7b789e82f"
+  integrity sha512-rzoFQmgTaao4qKxy0eqNjfBw6cbC58ubIUcZ3x3t1RnLr3SSvLf/Kd+Meha3UZ8u3D+hRo4Gvh3LJpcb03dTKg==
   dependencies:
     "@jupiterone/platform-sdk-errors" "^4.1.1"
     lodash.get "^4.4.2"
 
-"@jupiterone/query-language-parser@^6.8.3":
-  version "6.8.3"
-  resolved "https://registry.yarnpkg.com/@jupiterone/query-language-parser/-/query-language-parser-6.8.3.tgz#8171b9f0edd82f8d65fc1f9c87e18e134fdb578d"
-  integrity sha512-GccRTAw6ixcSVinQNNzUvtMcG7hCZ4Q1CXRygwoxi8xpmH0hRw40OYXsYAm1V3ahB09FbxVVeYE6Pv/g3Jzw8w==
+"@jupiterone/query-language-parser@^6.9.0":
+  version "6.9.0"
+  resolved "https://registry.yarnpkg.com/@jupiterone/query-language-parser/-/query-language-parser-6.9.0.tgz#11ca0ac0d39d6ecb049dda8840e011bd18de7a17"
+  integrity sha512-ZjWC16Z3FmC+CZXzcPCwC2Io40nh+kflmmOlaENztUBZs3/C9DsyKbzNtKcBW6wQrHgqccqGgU++sky2XwT1vw==
   dependencies:
     "@babel/code-frame" "^7.0.0"
-    "@jupiterone/query-language-interface-types" "^6.8.3"
+    "@jupiterone/query-language-interface-types" "^6.9.0"
     bowser "^2.3.0"
     dayjs "^1.7.7"
     didyoumean "^1.2.1"
